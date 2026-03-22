@@ -1,0 +1,60 @@
+Algorithm: TF-IDF + Logistic Regression Chatbot
+
+Step 1 : Load the training data
+Read the chatbot dataset from a JSON file
+Each intent contains example sentences and responses
+
+Step 2 : Prepare empty lists
+Create one list to store all tradining sentences 
+Create another list to store their corresponding intent labels
+
+Step 3 : Clean and process text
+Convert each sentence to lowercase
+Split sentences into words (tokenization)
+Convert words to their base form (lemmatization)
+Join words back into a clean sentence as TFIDF works on text not lists.
+
+Step 4 : Create training pairs
+Store each cleaned sentence in the sentence list (X)
+Store its correct intext tag in the label list (y)
+
+Step 5 : Convert text to numbers (TF-IDF)
+Transform all sentences into numberical vectors.
+Give more importance to meaningful words
+Reduce the impact of common words
+
+Step 6 : Encode intent labels
+Convert intent names (text) into numeric labels
+This makes them usable by machine learning models
+
+Step 7 : Train the machine learning model
+Use logistic regression to learn patterns
+Train the model using TF-IDF vectors and encoded labels 
+
+Step 8 : Save the trained model 
+Store rhe trained model for future use
+Avoid retraining everytime the chatbot runs
+
+Step 9 : Take user input 
+Accepts a sentence fron the user
+Clean and process it the same way as training data
+
+Step 10 : Predict Intent
+Convert user input into TF- IDF numbers
+Use the trained model to predict the intent
+
+Step 11 : Generate response 
+Match predicted intent with predefined responses 
+Return a suitable response to the user
+
+
+-----------------------------------------WORKFLOW---------------------------------------------
+Users enters sentence
+Sentence cleaned + lemmatized
+TF-IDF coverts text to numbers
+Logistic Regression predicts indent
+Response selected
+
+
+
+
